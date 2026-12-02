@@ -31,13 +31,13 @@ All wallpapers are 3840x2160, painted with AI (Codex image generation) in a flat
 
 <table>
   <tr>
-    <td><img src="backgrounds/1-the-crossing.png" alt="A bluesman walking toward a crossroads signpost with his guitar in hand"><br><sub>1 The Crossing</sub></td>
-    <td><img src="backgrounds/2-the-wait.png" alt="The bluesman playing guitar on a wooden chair by the road"><br><sub>2 The Wait</sub></td>
-    <td><img src="backgrounds/3-the-deal.png" alt="The bluesman at the crossing at night facing a giant stranger's shadow"><br><sub>3 The Deal</sub></td>
+    <td><img src="backgrounds/1-the-crossing.webp" alt="A bluesman walking toward a crossroads signpost with his guitar in hand"><br><sub>1 The Crossing</sub></td>
+    <td><img src="backgrounds/2-the-wait.webp" alt="The bluesman playing guitar on a wooden chair by the road"><br><sub>2 The Wait</sub></td>
+    <td><img src="backgrounds/3-the-deal.webp" alt="The bluesman at the crossing at night facing a giant stranger's shadow"><br><sub>3 The Deal</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/4-the-room.png" alt="The bluesman playing on the edge of an iron bed in a hotel room"><br><sub>4 The Room</sub></td>
-    <td><img src="backgrounds/5-shellac.png" alt="A portable gramophone and a shellac 78 record on a wooden floor"><br><sub>5 Shellac</sub></td>
-    <td><img src="backgrounds/6-coda.png" alt="An empty crossing where only his shadow is left"><br><sub>6 Coda</sub></td>
+    <td><img src="backgrounds/4-the-room.webp" alt="The bluesman playing on the edge of an iron bed in a hotel room"><br><sub>4 The Room</sub></td>
+    <td><img src="backgrounds/5-shellac.webp" alt="A portable gramophone and a shellac 78 record on a wooden floor"><br><sub>5 Shellac</sub></td>
+    <td><img src="backgrounds/6-coda.webp" alt="An empty crossing where only his shadow is left"><br><sub>6 Coda</sub></td>
   </tr>
 </table>
