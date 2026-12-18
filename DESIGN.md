@@ -23,7 +23,6 @@ on the ground; the art comes first.
 
 ## Surfaces
 - Active border: one solid window light (the room's sun patch), 4.1:1 against the rust walls; rust stays the accent.
-- Icons: Yaru-red, the closest stock icon set to rust.
 - Bar: Delta dark, paper text, rust for the active workspace.
 - Menu/launcher selection: rust wash with a solid rust edge.
 - btop/cava: graphs rise from the maroon shadow through rust into window light.

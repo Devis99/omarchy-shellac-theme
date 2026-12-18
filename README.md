@@ -15,7 +15,7 @@ omarchy theme install https://github.com/Devis99/omarchy-shellac-theme
 ## What's Included
 
 - Core Omarchy colours, a solid window-light window border and a matching bar, menu, launcher, popups and lock screen.
-- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp, plus Yaru-red icons.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp.
 - Six wallpapers in `backgrounds/`.
 - The palette as a Base24 scheme in `shellac-base24.yaml`.
 
@@ -27,7 +27,7 @@ It is a dark, dry theme, late afternoon rather than neon. The window light is th
 
 ## Wallpapers
 
-All wallpapers are 3840x2160, painted with AI (Codex image generation) in a flat gouache style seen from above, colour-matched as a set and upscaled. The theme is released under the MIT License. This is an unofficial tribute; the album cover is not included and belongs to its owners. Scene notes are in `backgrounds/SOURCES.md`.
+All wallpapers are 3840x2160, painted with AI (Codex image generation) in a flat gouache style seen from above, colour-matched as a set and upscaled. The theme is released under the MIT License. This is an unofficial tribute; the album cover is not included and belongs to its owners. Scene notes are in `SOURCES.md`.
 
 <table>
   <tr>
