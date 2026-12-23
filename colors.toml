@@ -36,3 +36,21 @@ bright_magenta       = "#a85e3e"  # mauve_hi
 # Focus is the window light in the room: one solid colour that reads on the rust walls.
 hyprland_active_border = "rgb(e89d63)"
 hyprland_inactive_border = "rgba(472a25aa)"  # curtain
+
+# ANSI terminal colors
+color0 = "#140605"
+color1 = "#b8352c"
+color2 = "#9e7b5e"
+color3 = "#e89d63"
+color4 = "#b25530"
+color5 = "#a85e3e"
+color6 = "#c98053"
+color7 = "#dbc0a0"
+color8 = "#a5856f"
+color9 = "#b8352c"
+color10 = "#9e7b5e"
+color11 = "#e89d63"
+color12 = "#b25530"
+color13 = "#a85e3e"
+color14 = "#c98053"
+color15 = "#dbc0a0"
