@@ -1,5 +1,7 @@
 # Shellac Omarchy Theme
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/shellac)
+
 A rust-and-shadow Omarchy theme about a bluesman at a Mississippi Delta crossroads, 1936. The palette is painted after the cover of Robert Johnson's *King of the Delta Blues Singers*: a near-black maroon ground, paper-cream text and one warm family of rust, dust and window light, with a solid window-light edge on the focused window.
 
 ## Preview
